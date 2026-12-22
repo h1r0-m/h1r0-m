@@ -22,7 +22,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: "username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=00000000&title_color=F472B6&icon_color=A78BFA&text_color=8B949E"
+          options: "username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFC5D3&icon_color=F9A8C0&ring_color=FFC5D3&text_color=8B949E"
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -30,7 +30,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=F472B6&text_color=8B949E"
+          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=FFC5D3&text_color=8B949E"
           path: dist/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -39,8 +39,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#F472B6&color_dots=#ebedf0,#E9D5FF,#C4B5FD,#A78BFA,#7C3AED
-            dist/snake-dark.svg?palette=github-dark&color_snake=#7DD3FC&color_dots=#161b22,#4C1D95,#6D28D9,#A78BFA,#DDD6FE
+            dist/snake.svg?color_snake=#EC4899&color_dots=#ebedf0,#FFE4EC,#FFC5D3,#F9A8C0,#EC4899
+            dist/snake-dark.svg?palette=github-dark&color_snake=#FFC5D3&color_dots=#161b22,#4A1D33,#8E3A63,#E07AA5,#FFC5D3
 
       - name: Publish to output branch
         run: |
