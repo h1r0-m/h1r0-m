@@ -37,7 +37,7 @@
 
 ---
 
-Hi, I'm Hiro, a third year MEng Aeronautical Engineering Student at Imperial College London. I like building things and also understanding how things work, and here I just intend to share whatever I'm working on / worked on. Recently, my curiosity lies in ML and neuroscience, specifically the mechanistic interpretability of neural networks and its (possible) connection with the underlying architecture of the human brain.
+Hi, I'm Hiro, a third year MEng Aeronautical Engineering Student at Imperial College London. I like building things and also understanding how things work, and here I just intend to share whatever I'm working on / worked on. Recently, my curiosity lies in ML and neuroscience, specifically the mechanistic interpretability of artificial neural networks and their (possible) connection with the underlying architecture of the human brain.
 
 very underwhelming stats:
 
