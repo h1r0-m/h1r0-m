@@ -4,9 +4,9 @@
 
 <h2>hiro</h2>
 
-✉️ <a href="mailto:your-email@example.com">email</a> &nbsp;·&nbsp; 📄 <a href="https://example.com/cv">cv</a> &nbsp;·&nbsp; 💼 <a href="https://www.linkedin.com/in/your-linkedin/">linkedin</a>
+✉️ <a href="mailto:hirofumi.muramoto@gmail.com">email</a> &nbsp;·&nbsp; 📄 <a href="https://drive.google.com/file/d/1uQyCedEzwhGF2EWP7d35QxYvL-T6yowq/view?usp=sharinghttps://example.com/cv">cv</a> &nbsp;
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=2000&color=A78BFA&vCenter=true&width=300&height=30&lines=your+cool+phrase+goes+here" alt="typing text" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=2000&color=FFC5D3&vCenter=true&width=300&height=30&lines=i+love+cinnamoroll+:)" alt="typing text" />
 
 </td>
 <td>
@@ -37,10 +37,7 @@
 
 ---
 
-- ✈️ MEng Aeronautical Engineering student at **Imperial College London**
-- 🧠 Curious about **mechanistic interpretability**, how neural networks (and real brains) compute
-- 🔬 Interested in **AI for scientific discovery**, statistical physics and dynamical systems
-- 🧩 Learning by building: everything here is written from scratch to understand *why* it works
+Hi, I'm Hiro, a MEng Aeronautical Engineering Student at Imperial College London. I like building things and also understanding how things work, and here I just intend to share whatever I'm working on / worked on. Recently, my curiosity lies in ML and neuroscience, specifically the mechanistic interpretability of neural networks and its (possible) connection with the underlying architecture of the human brain.
 
 <p align="center">
   <img height="165" src="https://raw.githubusercontent.com/h1r0-m/h1r0-m/output/stats.svg" />
