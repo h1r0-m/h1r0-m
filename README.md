@@ -6,7 +6,7 @@
 
 ✉️ <a href="mailto:hirofumi.muramoto@gmail.com">email</a> &nbsp;·&nbsp; 📄 <a href="https://drive.google.com/file/d/1uQyCedEzwhGF2EWP7d35QxYvL-T6yowq/view?usp=sharing">cv</a> &nbsp;
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=2000&color=FFC5D3&vCenter=true&width=300&height=30&lines=i+love+cinnamoroll+:)" alt="typing text" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=2000&color=FFC5D3&vCenter=true&width=300&height=30&lines=i+love+cinnamoroll+:)" alt="typing text" />
 
 </td>
 <td>
@@ -37,7 +37,7 @@
 
 ---
 
-Hi, I'm Hiro, a MEng Aeronautical Engineering Student at Imperial College London. I like building things and also understanding how things work, and here I just intend to share whatever I'm working on / worked on. Recently, my curiosity lies in ML and neuroscience, specifically the mechanistic interpretability of neural networks and its (possible) connection with the underlying architecture of the human brain.
+Hi, I'm Hiro, a third year MEng Aeronautical Engineering Student at Imperial College London. I like building things and also understanding how things work, and here I just intend to share whatever I'm working on / worked on. Recently, my curiosity lies in ML and neuroscience, specifically the mechanistic interpretability of neural networks and its (possible) connection with the underlying architecture of the human brain.
 
 very underwhelming stats:
 
